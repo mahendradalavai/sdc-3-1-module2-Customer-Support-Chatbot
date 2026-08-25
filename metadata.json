@@ -1,0 +1,6 @@
+{
+  "name": "Customer Support",
+  "description": "Conversational customer support chatbot with multi-tiered intent detection, fallback handling, structured answer cards, local Room database for interaction logging, and analytics dashboard with exportable Python analytics tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
